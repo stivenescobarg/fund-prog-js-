@@ -7,5 +7,13 @@ function calculateTip(billAmount, tipPercentage) {
     if (billAmount < 0 || tipPercentage < 0) {
         return 'Error: Los valores no pueden ser negativos';
     }
-    
+
+    return billAmount * (tipPercentage / 100);
+
 }
+
+console.log(calculateTip(100, 15));   
+console.log(calculateTip(-100, 15));   
+console.log(calculateTip(100, -5));   
+console.log(calculateTip("100", 15));  
+console.log(calculateTip(100, "15"));
