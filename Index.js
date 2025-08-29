@@ -3,4 +3,9 @@ function calculateTip(billAmount, tipPercentage) {
     if (typeof billAmount !== 'number' || typeof tipPercentage !== 'number') {
         return 'Error: Ambos parámetros deben ser números';
     }
+
+    if (billAmount < 0 || tipPercentage < 0) {
+        return 'Error: Los valores no pueden ser negativos';
+    }
+    
 }
